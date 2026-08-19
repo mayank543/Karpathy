@@ -7,8 +7,7 @@
     "karpathy": "./bin/karpathy.js"
   },
   "scripts": {
-    "build": "tsc",
-    "prepare": "npm run build"
+    "build": "tsc"
   },
   "keywords": [
     "cli",

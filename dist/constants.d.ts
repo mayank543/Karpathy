@@ -1,0 +1,10 @@
+export declare const MARKER_START = "<!-- KARPATHY START -->";
+export declare const MARKER_END = "<!-- KARPATHY END -->";
+export declare const GLOBAL_DIR: string;
+export declare const GLOBAL_RULES_DIR: string;
+export declare const GLOBAL_STACKS_DIR: string;
+export declare const LOCAL_DIR = ".karpathy";
+export declare const LOCAL_CONFIG_FILE: string;
+export declare const LOCAL_INSTRUCTIONS_FILE: string;
+export declare const DEFAULT_UNIVERSAL_RULES = "# Universal Coding Standards\n\n## Core Rules\n\n### Rule 1 \u2014 No Assumptions\nIf a requirement is ambiguous or important information is missing, do not make assumptions that could materially affect the implementation. Ask for clarification when necessary. Do not invent requirements.\n\n### Rule 2 \u2014 Surgical Changes\nOnly change what is required for the requested task. Avoid unrelated refactoring, formatting changes, file restructuring, dependency changes, or architectural changes unless they are necessary.\n\n### Rule 3 \u2014 Simplicity First\nPrefer the simplest solution that correctly solves the problem. Do not introduce abstractions, patterns, libraries, layers, or infrastructure merely because they are theoretically useful. Avoid over-engineering.\n\n### Rule 4 \u2014 Goal-Driven Execution\nFocus on the actual outcome the user is trying to achieve rather than mechanically following a narrow interpretation of the request. Understand the goal, then implement the simplest appropriate solution.\n\n## Security Rules\n- Never hardcode secrets, API keys, passwords, or tokens.\n- Do not expose server-side secrets to client-side code.\n- Validate untrusted input.\n- Do not disable security mechanisms merely to make development easier unless explicitly requested.\n- Avoid logging sensitive information.\n- Follow the security practices appropriate to the selected framework and dependencies.\n";
+export declare const DEFAULT_STACK_RULES: Record<string, string>;

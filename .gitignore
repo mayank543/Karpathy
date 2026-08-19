@@ -1,8 +1,6 @@
 # Dependency directories
 node_modules/
 
-# Transpiled JavaScript outputs
-dist/
 
 # Local testing and scratch directories
 scratch/

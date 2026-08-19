@@ -1,0 +1,12 @@
+{
+  "stacks": [
+    "nodejs",
+    "typescript"
+  ],
+  "platforms": [
+    "agents",
+    "claude",
+    "copilot",
+    "gemini"
+  ]
+}
